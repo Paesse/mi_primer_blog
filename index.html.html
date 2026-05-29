@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog de Jose</title>
+    <style>
+        /* Reset básico y fuente */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+        }
+
+        /* Selector con ID (Header) */
+        #titulo {
+            background-color: tomato;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        main {
+            max-width: 850px;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+        }
+
+        /* Agrupación de selectores */
+        h2, h3 {
+            color: brown;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 8px;
+            margin-top: 30px;
+        }
+
+        /* Selectores de clase */
+        .texto {
+            color: slateblue;
+            line-height: 1.8;
+            font-size: 1.05rem;
+        }
+
+        .especial {
+            font-weight: bold;
+            color: #d35400;
+            font-size: 1.1rem;
+            text-align: center;
+            padding: 10px;
+        }
+
+        /* Selector de descendientes */
+        div p {
+            background-color: #fdfdfd;
+            padding: 15px 20px;
+            border-left: 5px solid slateblue;
+            margin: 15px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        /* Estilos del footer y Floats */
+        footer {
+            background-color: #2c3e50;
+            padding: 25px 40px;
+            margin-top: 50px;
+            overflow: hidden; /* Limpia los floats */
+        }
+
+        /* Quitamos márgenes y flotamos a la izquierda */
+        footer p {
+            margin: 0;
+            float: left;
+            color: #ecf0f1;
+            font-size: 1rem;
+        }
+
+        /* Enlaces del footer, sin decoración y flotando a la derecha */
+        footer a {
+            color: white;
+            text-decoration: none;
+            float: right;
+            font-weight: bold;
+            /* Transición suave para el color */
+            transition: color 0.3s ease;
+        }
+
+        /* Pseudo-clase hover */
+        footer a:hover {
+            color: cornflowerblue;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- El ID #titulo servirá también como ancla -->
+    <header id="titulo">
+        <h1>Mi Viaje Aprendiendo Desarrollo Web</h1>
+        <p>Por: Jose</p>
+    </header>
+
+    <main>
+        <h2>El Comienzo de una Aventura Digital</h2>
+        <div>
+            <p class="texto">Bienvenidos a mi blog. Soy Jose y acabo de empezar en este fascinante mundo del desarrollo web. Si hay algo que he aprendido recientemente, impulsado por mis lecturas sobre el poder del pensamiento positivo, es que cualquier desafío nuevo puede superarse con la actitud correcta y mucha perseverancia.</p>
+            
+            <p class="texto">Al principio, ver un documento en blanco me parecía tan complejo como intentar cuadrar una hoja de trabajo de 12 columnas para un proyecto de contabilidad o tratar de entender las relaciones de tablas en una base de datos de Access para la universidad. Sin embargo, poco a poco he ido comprendiendo que construir una página web es simplemente organizar la información paso a paso, con lógica, orden y paciencia.</p>
+            
+            <p class="especial">El desarrollo web no se trata de memorizar código de memoria, sino de entender cómo interactúan los elementos para crear una experiencia única.</p>
+        </div>
+
+        <h3>Los Pilares: HTML y CSS</h3>
+        <div>
+            <p class="texto">Todo se basa en dos lenguajes fundamentales. El HTML es como la estructura o el esqueleto de la página. Me gusta pensar en ello como el código base de un videojuego retro, donde todo el contenido crudo y la lógica interna existen. Es lo que nos permite colocar párrafos, títulos, listas y enlaces estructurados.</p>
+            
+            <p class="texto">Luego, entra el CSS, que es donde ocurre toda la magia visual. Aplicar CSS es como instalarle un buen port de PC a un juego clásico como el Ocarina of Time (el mod de Ship of Harkinian es un gran ejemplo) para agregarle texturas en alta resolución, soporte de cámara panorámica, asignar todos los controles a un mando de PS4 y hacer que todo se vea espectacular y fluido en tiempos modernos. Con CSS, tomamos el control absoluto: cambiamos los colores, los márgenes y las posiciones de cada elemento.</p>
+        </div>
+
+        <h3>Aplicando lo Aprendido en el Curso</h3>
+        <div>
+            <p class="texto">En esta misma página estoy aplicando conceptos clave que aprendí viendo los tutoriales. He utilizado identificadores únicos para darle un fondo llamativo al título principal. También he agrupado selectores para que todos mis subtítulos tengan el mismo color y formato sin tener que repetir código en mi archivo.</p>
+            
+            <p class="texto">Además, aprendí a usar selectores de descendientes, como el que le da este fondo especial y el borde lateral a los párrafos dentro de estas cajas, y he jugado con las transiciones y los elementos flotantes (floats) en el pie de página para darle un toque interactivo y profesional a la navegación.</p>
+        </div>
+    </main>
+
+    <!-- Footer con floats, transition y hover -->
+    <footer>
+        <p>Copyright © 2026 - El Blog de Jose</p>
+        <!-- Enlace de ancla apuntando al ID #titulo -->
+        <a href="#titulo">Ir al comienzo</a>
+    </footer>
+
+</body>
+</html>
